@@ -1,0 +1,37 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+button {
+  margin: 50px;
+  background-color: azure;
+  height: 40px;
+  width: 90px;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(4, 0.5fr);
+}
+
+.btn {
+  height: 40px;
+  width: 40px;
+  margin: 2px auto;
+  border: none;
+  background-color: rgb(57, 216, 57);
+  border-radius: 0px;
+}
+
+.btn-open {
+  height: 40px;
+  width: 40px;
+  margin: 2px auto;
+  border: none;
+  background-color: transparent;
+  border-radius: 0px;
+}
